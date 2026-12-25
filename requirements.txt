@@ -5,5 +5,5 @@ httpx==0.28.1
 langchain-openai==0.3.28
 openlit==1.35.0
 pydantic==2.12.5
-python-dotenv==1.2.1
+python-dotenv==1.2.2
 uvicorn==0.34.0
