@@ -201,7 +201,7 @@ Analyzes failed test logs and error traces → writes minimal localized patches 
 
 All crews support **dry run mode** (`--dry-run`) — simulates the full pipeline without making API calls.
 
-Every crew run is **automatically traced** in Langfuse via OpenLit/OTEL — token counts, latency, cost per agent.
+OpenLit tracing is optional and disabled in the default install. The current CrewAI release needs an OpenTelemetry range incompatible with the tested OpenLit versions. The crew hooks remain available for a separately validated environment.
 
 ---
 
@@ -324,7 +324,7 @@ Full audit trail for every LLM call in the system.
 - **Every LLM call** traced — model, provider, tokens in/out, latency, cost
 - **Crew execution timelines** — see which agent took how long
 - **Cost analytics** — track spend per crew, per agent, per day
-- Connected via **OpenLit → OTEL** pipeline (already wired in all crew code)
+- Optional OpenLit hooks require compatible dependencies and explicit configuration.
 
 ### Uptime Kuma
 - **9 service health monitors** — checks every 30 seconds
